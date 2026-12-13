@@ -1,5 +1,7 @@
 # BetterServerStatus
 
+[![Build](https://github.com/mrfrenchguy23445/BetterStatus/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/mrfrenchguy23445/BetterStatus/actions/workflows/build.yml)
+
 A Minecraft network monitoring plugin with separate BungeeCord and Velocity proxy adapters and a Paper/Spigot PlaceholderAPI backend.
 
 ## Modules
